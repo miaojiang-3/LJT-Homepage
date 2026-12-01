@@ -19,13 +19,6 @@ redirect_from:
     in vision-language models, and LLM truthfulness and interpretability.
   </p>
 
-  <div class="home-secret-quote">
-    <blockquote>
-      "The future of language models lies not in scale alone, but in their ability
-      to reason truthfully and robustly."
-    </blockquote>
-  </div>
-
   <h3 id="academic-background">Academic Background</h3>
 
   <ul class="academic-list">
@@ -104,10 +97,6 @@ redirect_from:
     <li>Google Scholar: <a href="https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate">Google Scholar</a></li>
     <li>X (Twitter): <a href="https://twitter.com/junteng88716710">@junteng88716710</a></li>
   </ul>
-
-  <div class="page__meta" itemprop="datePublished">
-    <strong>Published:</strong> 2026-01-12
-  </div>
 
   <footer class="page__meta">
     <p>
